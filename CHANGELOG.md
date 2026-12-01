@@ -2,6 +2,7 @@
 
 ## 1.3.1 - 2026-12-01
 
+- Patch cross-spawn and zod; use upstream react-use 17.6.1 to replace its vulnerable cookie dependency.
 - Patch ws, websocket-driver and websocket-extensions development dependencies for newly indexed security advisories.
 - Bundle versioned multi-page catalog documentation with source and distribution validation.
 
