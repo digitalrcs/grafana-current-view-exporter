@@ -16,10 +16,22 @@
       "large": "img/logo.svg"
     },
     "links": [
-      { "name": "DigitalRCS", "url": "https://www.digitalrcs.com" },
-      { "name": "Documentation", "url": "https://github.com/digitalrcs/grafana-current-view-exporter/wiki" },
-      { "name": "Source", "url": "https://github.com/digitalrcs/grafana-current-view-exporter" },
-      { "name": "Issues", "url": "https://github.com/digitalrcs/grafana-current-view-exporter/issues" }
+      {
+        "name": "DigitalRCS",
+        "url": "https://www.digitalrcs.com"
+      },
+      {
+        "name": "Documentation",
+        "url": "https://github.com/digitalrcs/grafana-current-view-exporter/wiki"
+      },
+      {
+        "name": "Source",
+        "url": "https://github.com/digitalrcs/grafana-current-view-exporter"
+      },
+      {
+        "name": "Issues",
+        "url": "https://github.com/digitalrcs/grafana-current-view-exporter/issues"
+      }
     ],
     "screenshots": [
       {
@@ -59,5 +71,6 @@
   "dependencies": {
     "grafanaDependency": ">=12.4.0",
     "plugins": []
-  }
+  },
+  "docsPath": "catalog-docs"
 }

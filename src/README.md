@@ -105,3 +105,8 @@ When reporting a capture problem, include your Grafana version, plugin version, 
 ## License
 
 Apache-2.0. Developed by [DigitalRCS](https://www.digitalrcs.com).
+
+
+## Versioned user guide
+
+Read the [multi-page documentation](https://github.com/digitalrcs/grafana-current-view-exporter/tree/docs/multi-page-documentation/catalog-docs) for configuration, supported workflows, and troubleshooting.
