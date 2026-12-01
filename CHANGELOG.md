@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1 - 2026-12-01
+
+- Patch cross-spawn and zod; use upstream react-use 17.6.1 to replace its vulnerable cookie dependency.
+- Patch ws, websocket-driver and websocket-extensions development dependencies for newly indexed security advisories.
+- Bundle versioned multi-page catalog documentation with source and distribution validation.
+
 ## 1.3.0 - 2026-11-05
 
 - Add browser-local PDF download alongside PNG for current-panel and whole-dashboard captures.
