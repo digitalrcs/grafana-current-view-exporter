@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 - 2026-12-01
+
+- Bundle versioned multi-page catalog documentation with source and distribution validation.
+
 ## 1.3.0 - 2026-11-05
 
 - Add browser-local PDF download alongside PNG for current-panel and whole-dashboard captures.
