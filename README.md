@@ -138,3 +138,7 @@ The packaged catalog description comes from **`src/README.md`**, not this root R
 - [GitHub Wiki](https://github.com/digitalrcs/grafana-current-view-exporter/wiki)
 
 The tag-based GitHub release workflow builds the plugin ZIP with provenance attestation. Catalog README changes must be included in a **new versioned archive** and sent through **Update submission** on the existing Grafana submission; changing the README on GitHub alone does not replace the archive already under review.
+
+## Versioned documentation
+
+Read the [plugin documentation](catalog-docs/index.md). To preview or maintain it, follow the [documentation maintenance guide](catalog-docs/README.md).
